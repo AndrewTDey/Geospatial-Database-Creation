@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-21T07:20:00Z",
+  "_captured_run_id": "r_373fb7a9abf54a98ae38534043b00b04",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table work.tblids created.",
+    "NOTE: Wrote work.Table_B25014 (3 rows, 4 columns).",
+    "NOTE: Wrote work.Table_B25077 (2 rows, 4 columns).",
+    "NOTE: Wrote work.Table_B06012 (2 rows, 4 columns).",
+    "NOTE: Wrote work.Table_B19013 (1 rows, 4 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

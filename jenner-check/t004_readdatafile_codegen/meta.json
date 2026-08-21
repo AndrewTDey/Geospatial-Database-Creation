@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_readdatafile_codegen",
+  "source_file": "ACS 5-year Estimates Import Code.sas",
+  "source_blob_sha": "ab4830e022535c5c4eda5f0b2149495ac8216ee4",
+  "source_commit": "1b99cb3f139b51c9a780a18ab036b1166c876af7",
+  "notes": "Caller for Macro 4 (ReadDataFile) plus Macro 3 (TablesBySeq), exercising the source's self-modifying codegen pattern: a DATA step writes a second SAS program as text via FILE/PUT, then %includes and runs it. Unchanged in logic from the source (including the reference to the never-assigned 'position' variable, which SAS auto-vivifies as an all-missing numeric with a NOTE rather than an error -- verified this is standard documented SAS DATA step behavior, not something introduced by this bundle). &rootdir (./gen/) and &sourced (./data/) point at two DCREATE'd subdirectories of the run's own writable working directory instead of the source's external, machine-specific paths -- kept distinct because the source itself keeps the generated-program directory and the raw-data directory separate. A DATA _NULL_ step writes a small mock comma-delimited ACS 'estimate' sequence file (2 rows) to &sourced inline, matching the exact column layout ReadDataFile's generated INPUT statement expects for a 1-table, 2-variable sequence (mirrors the seq 0015/table B25014 metadata used in t001-t003), so the bundle needs no separate shipped input file."
+}

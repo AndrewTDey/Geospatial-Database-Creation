@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-21T07:10:00Z",
+  "_captured_run_id": "r_5f7ad3fccf874dd883ff0b60ddb5b5cd",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.SeqTabLookup (8 rows, 4 columns).",
+    "NOTE: Wrote work.Table_B25014 (3 rows, 4 columns).",
+    "NOTE: Wrote work.Seq_0015 (3 rows, 4 columns).",
+    "NOTE: PROC PRINT completed: 3 observations printed, 4 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

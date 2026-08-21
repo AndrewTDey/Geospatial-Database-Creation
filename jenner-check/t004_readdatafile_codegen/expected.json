@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-21T07:40:00Z",
+  "_captured_run_id": "r_1ae53685f9674a53bfea1ca143ef53a9",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.Seq_0015 (3 rows, 4 columns).",
+    "NOTE: Option TITLE changed to e20115ma0015000.",
+    "NOTE: Read 2 rows from ./data/e20115ma0015000.txt.",
+    "NOTE: Wrote work.SFe0015ma (2 rows, 8 columns).",
+    "NOTE: PROC PRINT completed: 2 observations printed, 8 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

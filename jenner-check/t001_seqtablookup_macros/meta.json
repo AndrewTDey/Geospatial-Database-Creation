@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_seqtablookup_macros",
+  "source_file": "ACS 5-year Estimates Import Code.sas",
+  "source_blob_sha": "ab4830e022535c5c4eda5f0b2149495ac8216ee4",
+  "source_commit": "1b99cb3f139b51c9a780a18ab036b1166c876af7",
+  "notes": "Callers for Macro 2 (TableShells) and Macro 3 (TablesBySeq), unchanged from the source file except the TablesBySeq %mend clause, rewritten from the source's non-standard '%mend(TablesBySeq);' to the documented '%mend TablesBySeq;' form. Mock work.SeqTabLookup (8 rows) supplied in place of the Census-provided lookup table the source normally reads via LIBNAME stubs, matching the tblid/seq/order/title columns the macros actually reference."
+}

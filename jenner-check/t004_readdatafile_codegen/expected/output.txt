@@ -1,0 +1,7 @@
+                                                    e20115ma0015000
+
+
+  Obs  FILEID  FILETYPE  STUSAB  CHARITER  SEQUENCE  LOGRECNO  B25014e1  B25014e2
+    1  ACSSF   e         ma      000       0015      0000001      45230        12
+    2  ACSSF   e         ma      000       0015      0000002      38120         9
+
