@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_anygeo_macro",
+  "source_file": "ACS 5-year Estimates Import Code.sas",
+  "source_blob_sha": "ab4830e022535c5c4eda5f0b2149495ac8216ee4",
+  "source_commit": "1b99cb3f139b51c9a780a18ab036b1166c876af7",
+  "notes": "Caller for Macro 1 (AnyGeo), unchanged from the source except the INFILE source: the source's \"&sourced.&geography..txt\" (an external Census download path) is replaced with a \"geosrc\" fileref populated inline from DATALINES just above the macro, so the bundle needs no external input file. The inline sample is a synthesized fixed-width ACS geography header (3 rows: MA state row + two place rows) built to the exact column layout (1-6, 7-8, ..., 128-137, 176-415) the source's INPUT statement expects."
+}

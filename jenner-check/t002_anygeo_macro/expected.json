@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-21T07:35:00Z",
+  "_captured_run_id": "r_d167b3cb35e644d498af2ed3d03a315a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 3 rows from geosrc.",
+    "NOTE: Wrote work.e20115ma (3 rows, 20 columns).",
+    "NOTE: PROC PRINT completed: 3 observations printed, 7 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

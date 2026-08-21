@@ -1,0 +1,11 @@
+
+  Obs   tblid   seq                             title  order
+    1  B25014  0015  Tenure by Occupants per Room          1
+    2  B25014  0015  Universe: Occupied housing units      .
+    3  B25014  0015  Owner occupied                        2
+
+  Obs   tblid   seq                             title  order
+    1  B25014  0015  Tenure by Occupants per Room          1
+    2  B25014  0015  Universe: Occupied housing units      .
+    3  B25014  0015  Owner occupied                        2
+

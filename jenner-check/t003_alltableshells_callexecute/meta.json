@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_alltableshells_callexecute",
+  "source_file": "ACS 5-year Estimates Import Code.sas",
+  "source_blob_sha": "ab4830e022535c5c4eda5f0b2149495ac8216ee4",
+  "source_commit": "1b99cb3f139b51c9a780a18ab036b1166c876af7",
+  "notes": "Caller for Macro 5 (AllTableShells) and Macro 2 (TableShells), exercising PROC SQL + CALL EXECUTE dynamic macro dispatch (a distinct technique from t001's direct macro calls). Two mechanical corrections to the source: 'select distinct(tableid)' -> 'select distinct(tblid)' (work.SeqTabLookup has no tableid column; tblid is the column TableShells itself reads) and '%mend(AllTableShells);' -> '%mend AllTableShells;' (documented SAS 9.4 %MEND syntax takes a bare macro name, not a parenthesized one -- confirmed against the SAS 9.4 Macro Language Reference). Mock work.SeqTabLookup reused from t001 in place of the Census-provided lookup file."
+}

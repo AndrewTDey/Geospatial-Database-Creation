@@ -1,0 +1,23 @@
+NOTE: Option OBS changed to 100.
+NOTE: Fileref GEOSRC assigned to temp file.
+NOTE: DATA _null_
+
+NOTE: Writing to fileref geosrc (/tmp/work/r_d167b3cb35e644d498af2ed3d03a315a/work/2309bf43-6ce9-405c-bdd1-899973b915a4/jenner_temp_GEOSRC_b511d0fbb7184adcb781c100f3c620e3.tmp)
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.e20115ma
+
+NOTE: Reading from fileref geosrc (work/2309bf43-6ce9-405c-bdd1-899973b915a4/jenner_temp_GEOSRC_b511d0fbb7184adcb781c100f3c620e3.tmp)
+
+NOTE: Read 3 rows from geosrc.
+NOTE: Wrote work.e20115ma (3 rows, 20 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=work.e20115ma
+
+NOTE: PROC PRINT completed: 3 observations printed, 7 variables

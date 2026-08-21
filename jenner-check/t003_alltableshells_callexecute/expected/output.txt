@@ -1,0 +1,17 @@
+
+  Obs   tblid   seq                             title  order
+    1  B25014  0015  Tenure by Occupants per Room          1
+    2  B25014  0015  Universe: Occupied housing units      .
+    3  B25014  0015  Owner occupied                        2
+
+  Obs   tblid   seq                                   title  order
+    1  B25077  0043  Median Value (Dollars)                      1
+    2  B25077  0043  Universe: Owner-occupied housing units      .
+
+  Obs   tblid   seq                                   title  order
+    1  B06012  0056  Total                                       1
+    2  B06012  0056  Below 100 percent of the poverty level      2
+
+  Obs   tblid   seq                                          title  order
+    1  B19013  0072  Median Household Income in the Past 12 Months      1
+

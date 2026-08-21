@@ -1,0 +1,66 @@
+NOTE: Option OBS changed to 100.
+NOTE: Option VALIDVARNAME changed to V7.
+NOTE: DATA work.SeqTabLookup
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote work.SeqTabLookup (8 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table work.tblids created.
+NOTE: PROC SQL statement used.
+NOTE: DATA _null_
+
+
+NOTE: Read 4 rows from work.tblids.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.Table_B25014
+
+
+NOTE: Read 8 rows from work.SeqTabLookup.
+NOTE: Wrote work.Table_B25014 (3 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.Table_B25077
+
+
+NOTE: Read 8 rows from work.SeqTabLookup.
+NOTE: Wrote work.Table_B25077 (2 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.Table_B06012
+
+
+NOTE: Read 8 rows from work.SeqTabLookup.
+NOTE: Wrote work.Table_B06012 (2 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.Table_B19013
+
+
+NOTE: Read 8 rows from work.SeqTabLookup.
+NOTE: Wrote work.Table_B19013 (1 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=work.Table_B25014
+
+NOTE: PROC PRINT completed: 3 observations printed, 4 variables
+NOTE: PROC PRINT data=work.Table_B25077
+
+NOTE: PROC PRINT completed: 2 observations printed, 4 variables
+NOTE: PROC PRINT data=work.Table_B06012
+
+NOTE: PROC PRINT completed: 2 observations printed, 4 variables
+NOTE: PROC PRINT data=work.Table_B19013
+
+NOTE: PROC PRINT completed: 1 observations printed, 4 variables

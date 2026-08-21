@@ -1,0 +1,6 @@
+
+  Obs  State Postal Abbreviation  Summary Level  Logical Record Number  State (FIPS Code)  ZIP Code Tabulation Area (5-digit)  geographic Identifier                       Area Name
+    1  MA                         040            0000001                25                 02138                               0400000US25            Massachusetts
+    2  MA                         160            0000002                25                 02139                               1600000US2507000       Cambridge city, Massachusetts
+    3  MA                         160            0000003                25                 02140                               1600000US2537000       Somerville city, Massachusetts
+
